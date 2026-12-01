@@ -30,7 +30,7 @@ use TYPO3\CMS\Core\Information\Typo3Version;
 class ApiClient
 {
     /** The extension's version: ext_emconf.php's and composer.json's (a unit test holds them equal). */
-    public const VERSION = '1.0.1';
+    public const VERSION = '1.0.2';
 
     /** Names this extension on its API calls (converter.studio's statistics of its connectors). */
     public const CLIENT_HEADER = 'X-Converter-Studio-Client';

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 - 2026-12-01
+
+- The package description now starts with the extension's title ("Title - Description"), the form the
+  TYPO3 Extension Repository reads its title from. No change in the code.
+
 ## 1.0.1 - 2026-12-01
 
 - Uploaded videos (with "Convert uploaded videos to MP4" on) no longer get an MP4 _next to_ them

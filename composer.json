@@ -1,7 +1,7 @@
 {
   "name": "converter-studio/typo3-converter-studio",
   "type": "typo3-cms-extension",
-  "description": "Converts HEIC and camera RAW photos to JPEG on upload, iPhone videos to MP4 and Office documents to PDF, and converts any file in the file list to one of 67 formats, through the Converter Studio API.",
+  "description": "Converter Studio: HEIC to JPEG, video to MP4, file conversion - Converts HEIC and camera RAW photos to JPEG on upload, iPhone videos to MP4 and Office documents to PDF, and converts any file in the file list to one of 67 formats, through the Converter Studio API.",
   "keywords": [
     "TYPO3",
     "extension",
@@ -65,7 +65,7 @@
   "extra": {
     "typo3/cms": {
       "extension-key": "converter_studio",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "web-dir": ".Build/public",
       "Package": {
         "providesPackages": {}
