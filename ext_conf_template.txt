@@ -1,0 +1,32 @@
+# cat=basic/enable/10; type=string; label=API key: Your converter.studio API key (cvs_live_…), made on https://converter.studio/account#api-keys. Conversions use the account's credits. The environment variable CONVERTER_STUDIO_API_KEY takes precedence and keeps the key out of config/system/settings.php.
+apiKey =
+
+# cat=upload/enable/10; type=boolean; label=Convert photos on upload: HEIC/HEIF and camera RAW photos (CR2, NEF, ARW, DNG) uploaded in the backend are stored as the format below instead (1 credit each). Most browsers cannot show HEIC or RAW files.
+convertImagesOnUpload = 1
+
+# cat=upload/enable/20; type=options[JPEG=jpg,PNG=png,WebP=webp]; label=Format for converted photos
+imageTarget = jpg
+
+# cat=upload/enable/30; type=boolean; label=Keep photo details: Keep the date and camera (EXIF) in converted photos. The GPS location is always removed.
+keepImageMetadata = 0
+
+# cat=upload/enable/40; type=boolean; label=Convert uploaded videos to MP4: MOV, AVI, MKV, WMV, FLV and 3GP videos are converted in the background to an H.264 MP4, which plays in every browser. The MP4 takes the video's place (the same file record, so pages and records using the video show the MP4) and the original is kept next to it. The price depends on each video's length and frame size, measured after the upload.
+convertVideosOnUpload = 0
+
+# cat=upload/enable/50; type=options[1080p=1080,720p=720,480p=480,Keep the size=keep]; label=Largest video height: Videos are never enlarged.
+videoMaxHeight = 1080
+
+# cat=upload/enable/60; type=boolean; label=Make PDF copies of uploaded documents: Word, Excel, PowerPoint and OpenDocument files get a PDF next to them (1 credit each).
+convertDocumentsOnUpload = 0
+
+# cat=upload/enable/70; type=boolean; label=Also convert frontend uploads: Uploads through frontend forms (for example EXT:form) are converted too. Off by default, because every visitor's upload would use your credits.
+convertFrontendUploads = 0
+
+# cat=advanced/enable/10; type=int+; label=Credit limit per file: A conversion that costs more waits for approval in the Converter Studio module.
+maxCredits = 20
+
+# cat=advanced/enable/20; type=int+; label=Seconds to wait during an upload: How long an upload waits for its photo to be converted. A photo that takes longer is stored as it is and converted in place shortly after.
+uploadWaitSeconds = 40
+
+# cat=advanced/enable/30; type=string; label=API address: Only for testing against another Converter Studio server. The environment variable CONVERTER_STUDIO_API_URL takes precedence.
+apiUrl = https://converter.studio/api

@@ -1,0 +1,295 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+  <f:layout name="Module" />
+
+  <f:section name="Content">
+    <h1>Converter Studio</h1>
+    <p class="lead">
+      <f:translate key="module.intro" extensionName="ConverterStudio" />
+    </p>
+
+    <f:if condition="{configured}">
+      <f:then>
+        <f:if condition="{account}">
+          <f:then>
+            <div class="card-container">
+              <div class="card card-size-medium">
+                <div class="card-header">
+                  <div class="card-header-body">
+                    <h2 class="card-title">
+                      <f:translate key="module.account" extensionName="ConverterStudio" />
+                    </h2>
+                    <span class="card-subtitle">{account.email}</span>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <dl class="row mb-0">
+                    <dt class="col-sm-5">
+                      <f:translate key="module.plan" extensionName="ConverterStudio" />
+                    </dt>
+                    <dd class="col-sm-7">{account.plan}</dd>
+                    <dt class="col-sm-5">
+                      <f:translate key="module.credits" extensionName="ConverterStudio" />
+                    </dt>
+                    <dd class="col-sm-7" data-converter-studio-credits>{account.credits}</dd>
+                    <dt class="col-sm-5">
+                      <f:translate key="module.key" extensionName="ConverterStudio" />
+                    </dt>
+                    <dd class="col-sm-7">
+                      <code>{maskedKey}</code>
+                      <f:if condition="{keySource} == 'environment'">
+                        (<f:translate
+                          key="module.keyFromEnvironment"
+                          extensionName="ConverterStudio"
+                        />)
+                      </f:if>
+                    </dd>
+                    <f:if condition="{customApi}">
+                      <dt class="col-sm-5">
+                        <f:translate key="module.apiUrl" extensionName="ConverterStudio" />
+                      </dt>
+                      <dd class="col-sm-7"><code>{apiUrl}</code></dd>
+                    </f:if>
+                  </dl>
+                </div>
+                <div class="card-footer">
+                  <a
+                    class="btn btn-default"
+                    href="https://converter.studio/pricing"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <f:translate key="module.buyCredits" extensionName="ConverterStudio" />
+                  </a>
+                </div>
+              </div>
+
+              <div class="card card-size-medium">
+                <div class="card-header">
+                  <div class="card-header-body">
+                    <h2 class="card-title">
+                      <f:translate key="module.uploads" extensionName="ConverterStudio" />
+                    </h2>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <ul class="list-unstyled mb-0">
+                    <li>
+                      <f:if condition="{rules.images}">
+                        <f:then>
+                          <f:translate
+                            key="module.rule.images"
+                            extensionName="ConverterStudio"
+                            arguments="{0: rules.imageTarget}"
+                          />
+                        </f:then>
+                        <f:else>
+                          <f:translate
+                            key="module.rule.imagesOff"
+                            extensionName="ConverterStudio"
+                          />
+                        </f:else>
+                      </f:if>
+                    </li>
+                    <li>
+                      <f:if condition="{rules.videos}">
+                        <f:then>
+                          <f:translate key="module.rule.videos" extensionName="ConverterStudio" />
+                        </f:then>
+                        <f:else>
+                          <f:translate
+                            key="module.rule.videosOff"
+                            extensionName="ConverterStudio"
+                          />
+                        </f:else>
+                      </f:if>
+                    </li>
+                    <li>
+                      <f:if condition="{rules.documents}">
+                        <f:then>
+                          <f:translate
+                            key="module.rule.documents"
+                            extensionName="ConverterStudio"
+                          />
+                        </f:then>
+                        <f:else>
+                          <f:translate
+                            key="module.rule.documentsOff"
+                            extensionName="ConverterStudio"
+                          />
+                        </f:else>
+                      </f:if>
+                    </li>
+                    <li>
+                      <f:translate
+                        key="module.rule.limit"
+                        extensionName="ConverterStudio"
+                        arguments="{0: rules.maxCredits}"
+                      />
+                    </li>
+                  </ul>
+                </div>
+                <div class="card-footer">
+                  <f:translate key="module.settingsHint" extensionName="ConverterStudio" />
+                </div>
+              </div>
+            </div>
+          </f:then>
+          <f:else>
+            <div class="callout callout-warning">
+              <div class="callout-content">
+                <div class="callout-title">
+                  <f:translate key="module.accountError" extensionName="ConverterStudio" />
+                </div>
+                <div class="callout-body">{accountError}</div>
+              </div>
+            </div>
+          </f:else>
+        </f:if>
+      </f:then>
+      <f:else>
+        <div class="callout callout-info">
+          <div class="callout-content">
+            <div class="callout-title">
+              <f:translate key="module.setupTitle" extensionName="ConverterStudio" />
+            </div>
+            <div class="callout-body">
+              <p>
+                <f:translate key="module.setup1" extensionName="ConverterStudio" />
+                <a href="https://converter.studio/account#api-keys" target="_blank" rel="noopener"
+                  >converter.studio/account</a
+                >
+              </p>
+              <p>
+                <f:translate key="module.setup2" extensionName="ConverterStudio" />
+                <code>CONVERTER_STUDIO_API_KEY</code>
+              </p>
+            </div>
+          </div>
+        </div>
+      </f:else>
+    </f:if>
+
+    <h2>
+      <f:translate key="module.jobs" extensionName="ConverterStudio" />
+    </h2>
+    <div
+      data-converter-studio-module
+      data-active="{activeCount}"
+      class="callout callout-notice{f:if(condition: activeCount, else: ' d-none')}"
+    >
+      <div class="callout-content">
+        <div class="callout-body">
+          <f:translate key="module.working" extensionName="ConverterStudio" />
+        </div>
+      </div>
+    </div>
+    <f:if condition="{jobs}">
+      <f:then>
+        <div class="table-fit">
+          <table class="table table-striped table-hover">
+            <thead>
+              <tr>
+                <th><f:translate key="module.col.file" extensionName="ConverterStudio" /></th>
+                <th><f:translate key="module.col.to" extensionName="ConverterStudio" /></th>
+                <th><f:translate key="module.col.result" extensionName="ConverterStudio" /></th>
+                <th><f:translate key="module.col.status" extensionName="ConverterStudio" /></th>
+                <th class="text-end">
+                  <f:translate key="module.col.credits" extensionName="ConverterStudio" />
+                </th>
+                <th><f:translate key="module.col.created" extensionName="ConverterStudio" /></th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <f:for each="{jobs}" as="job">
+                <tr data-job="{job.uid}" data-status="{job.status}">
+                  <td>
+                    <f:if condition="{job.folderUrl}">
+                      <f:then><a href="{job.folderUrl}">{job.fileName}</a></f:then>
+                      <f:else>{job.fileName}</f:else>
+                    </f:if>
+                  </td>
+                  <td>{job.target} <small class="text-body-secondary">{job.modeLabel}</small></td>
+                  <td>
+                    <f:if condition="{job.resultUrl}">
+                      <f:then><a href="{job.resultUrl}">{job.resultName}</a></f:then>
+                      <f:else>{job.resultName}</f:else>
+                    </f:if>
+                  </td>
+                  <td>
+                    <f:if condition="{job.done}">
+                      <f:then><span class="badge badge-success">{job.statusLabel}</span></f:then>
+                      <f:else if="{job.failed}">
+                        <span class="badge badge-danger">{job.statusLabel}</span>
+                      </f:else>
+                      <f:else if="{job.quoted}">
+                        <span class="badge badge-warning">{job.statusLabel}</span>
+                      </f:else>
+                      <f:else>
+                        <span class="badge badge-info">{job.statusLabel}</span>
+                        <f:if condition="{job.progress}"> {job.progress}%</f:if>
+                      </f:else>
+                    </f:if>
+                    <f:if condition="{job.error}">
+                      <div class="text-body-secondary"><small>{job.error}</small></div>
+                    </f:if>
+                  </td>
+                  <td class="text-end">{job.credits}</td>
+                  <td>{job.createdText}</td>
+                  <td class="text-end">
+                    <div class="btn-group">
+                      <f:if condition="{job.quoted}">
+                        <button
+                          type="button"
+                          class="btn btn-default btn-sm"
+                          data-converter-studio-action="approve"
+                          data-uid="{job.uid}"
+                          data-credits="{job.credits}"
+                        >
+                          <f:translate key="module.approve" extensionName="ConverterStudio" />
+                        </button>
+                      </f:if>
+                      <f:if condition="{job.failed}">
+                        <button
+                          type="button"
+                          class="btn btn-default btn-sm"
+                          data-converter-studio-action="retry"
+                          data-uid="{job.uid}"
+                        >
+                          <f:translate key="module.retry" extensionName="ConverterStudio" />
+                        </button>
+                      </f:if>
+                      <f:if condition="!{job.active}">
+                        <button
+                          type="button"
+                          class="btn btn-default btn-sm"
+                          data-converter-studio-action="remove"
+                          data-uid="{job.uid}"
+                        >
+                          <f:translate key="module.remove" extensionName="ConverterStudio" />
+                        </button>
+                      </f:if>
+                    </div>
+                  </td>
+                </tr>
+              </f:for>
+            </tbody>
+          </table>
+        </div>
+      </f:then>
+      <f:else>
+        <p><f:translate key="module.noJobs" extensionName="ConverterStudio" /></p>
+      </f:else>
+    </f:if>
+
+    <h2>
+      <f:translate key="module.background" extensionName="ConverterStudio" />
+    </h2>
+    <p><f:translate key="module.backgroundText" extensionName="ConverterStudio" /></p>
+    <pre><code>vendor/bin/typo3 converterstudio:work
+vendor/bin/typo3 converterstudio:convert 1:/user_upload/ --from=heic,heif --to=jpg --replace --wait</code></pre>
+    <p class="text-body-secondary">
+      <small><f:translate key="module.privacy" extensionName="ConverterStudio" /></small>
+    </p>
+  </f:section>
+</html>

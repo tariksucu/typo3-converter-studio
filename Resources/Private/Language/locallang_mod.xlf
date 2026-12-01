@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="EXT:converter_studio/Resources/Private/Language/locallang_mod.xlf" date="2026-11-22T00:00:00Z" product-name="converter_studio">
+        <header/>
+        <body>
+            <trans-unit id="title" resname="title">
+                <source>Converter Studio</source>
+            </trans-unit>
+            <trans-unit id="description" resname="description">
+                <source>Your converter.studio account and credits, what happens to uploaded photos, videos and documents, and every conversion with its result.</source>
+            </trans-unit>
+            <trans-unit id="shortDescription" resname="shortDescription">
+                <source>File conversions</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

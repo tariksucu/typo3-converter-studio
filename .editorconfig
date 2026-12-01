@@ -1,0 +1,3 @@
+# The TYPO3 coding guidelines: PHP, XLIFF and SQL with four spaces; the rest as the repository says.
+[*.{php,xlf,sql,xml}]
+indent_size = 4

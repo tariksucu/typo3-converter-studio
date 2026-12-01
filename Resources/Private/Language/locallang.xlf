@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="EXT:converter_studio/Resources/Private/Language/locallang.xlf" date="2026-11-22T00:00:00Z" product-name="converter_studio">
+        <header/>
+        <body>
+            <trans-unit id="contextMenu.convert" resname="contextMenu.convert">
+                <source>Convert with Converter Studio…</source>
+            </trans-unit>
+            <trans-unit id="upload.converted" resname="upload.converted">
+                <source>%1$s was converted to %2$s. Credits used: %3$d.</source>
+            </trans-unit>
+            <trans-unit id="upload.failed" resname="upload.failed">
+                <source>%1$s was stored as it is, without converting it: %2$s</source>
+            </trans-unit>
+            <trans-unit id="upload.later" resname="upload.later">
+                <source>%1$s was stored as it is for now: converting it takes longer than an upload waits. It is converted in place within a few minutes.</source>
+            </trans-unit>
+            <trans-unit id="upload.quoted" resname="upload.quoted">
+                <source>%1$s was stored as it is: converting it costs %2$d credits, more than the limit per file. Approve it in Media &gt; Converter Studio.</source>
+            </trans-unit>
+            <trans-unit id="upload.queued" resname="upload.queued">
+                <source>%1$s was uploaded. Converter Studio is making a %2$s copy next to it.</source>
+            </trans-unit>
+            <trans-unit id="upload.swapQueued" resname="upload.swapQueued">
+                <source>%1$s was uploaded. Converter Studio is converting it to %2$s in the background: the %2$s then takes its place wherever it is used, and the original stays next to it.</source>
+            </trans-unit>
+            <trans-unit id="status.queued" resname="status.queued">
+                <source>Queued</source>
+            </trans-unit>
+            <trans-unit id="status.uploading" resname="status.uploading">
+                <source>Uploading</source>
+            </trans-unit>
+            <trans-unit id="status.converting" resname="status.converting">
+                <source>Converting</source>
+            </trans-unit>
+            <trans-unit id="status.quoted" resname="status.quoted">
+                <source>Waiting for approval</source>
+            </trans-unit>
+            <trans-unit id="status.done" resname="status.done">
+                <source>Done</source>
+            </trans-unit>
+            <trans-unit id="status.failed" resname="status.failed">
+                <source>Failed</source>
+            </trans-unit>
+            <trans-unit id="mode.sibling" resname="mode.sibling">
+                <source>new file</source>
+            </trans-unit>
+            <trans-unit id="mode.replace" resname="mode.replace">
+                <source>replaces the file</source>
+            </trans-unit>
+            <trans-unit id="mode.swap" resname="mode.swap">
+                <source>replaces the file, original kept</source>
+            </trans-unit>
+            <trans-unit id="error.noFile" resname="error.noFile">
+                <source>The file was not found, or you may not read it.</source>
+            </trans-unit>
+            <trans-unit id="error.notConfigured" resname="error.notConfigured">
+                <source>Add your converter.studio API key in the extension configuration first.</source>
+            </trans-unit>
+            <trans-unit id="error.formatsUnavailable" resname="error.formatsUnavailable">
+                <source>The list of formats could not be loaded from converter.studio. Try again in a few minutes.</source>
+            </trans-unit>
+            <trans-unit id="error.unsupported" resname="error.unsupported">
+                <source>converter.studio cannot convert this file to that format.</source>
+            </trans-unit>
+            <trans-unit id="error.noTargets" resname="error.noTargets">
+                <source>converter.studio converts this file only to formats this site does not accept (allowed file extensions).</source>
+            </trans-unit>
+            <trans-unit id="error.noPermission" resname="error.noPermission">
+                <source>You may not add files to this folder or change this file.</source>
+            </trans-unit>
+            <trans-unit id="error.noJob" resname="error.noJob">
+                <source>This conversion was not found.</source>
+            </trans-unit>
+            <trans-unit id="error.busy" resname="error.busy">
+                <source>This conversion is being worked on right now. Try again in a minute.</source>
+            </trans-unit>
+            <trans-unit id="error.invalid" resname="error.invalid">
+                <source>Invalid request.</source>
+            </trans-unit>
+            <trans-unit id="error.storeFailed" resname="error.storeFailed">
+                <source>The converted file could not be stored.</source>
+            </trans-unit>
+            <trans-unit id="error.generic" resname="error.generic">
+                <source>Something went wrong. Try again in a few minutes.</source>
+            </trans-unit>
+            <trans-unit id="dialog.title" resname="dialog.title">
+                <source>Convert %s</source>
+            </trans-unit>
+            <trans-unit id="dialog.format" resname="dialog.format">
+                <source>Convert to</source>
+            </trans-unit>
+            <trans-unit id="dialog.where" resname="dialog.where">
+                <source>Result</source>
+            </trans-unit>
+            <trans-unit id="dialog.copy" resname="dialog.copy">
+                <source>Add it as a new file next to the original</source>
+            </trans-unit>
+            <trans-unit id="dialog.replace" resname="dialog.replace">
+                <source>Replace the original (same file record: pages and records using it show the new file)</source>
+            </trans-unit>
+            <trans-unit id="dialog.replaceHelp" resname="dialog.replaceHelp">
+                <source>For images only. The file gets the new extension; its metadata stays.</source>
+            </trans-unit>
+            <trans-unit id="dialog.credits" resname="dialog.credits">
+                <source>Uses your converter.studio credits: most files cost 1 credit; video is priced by its length and frame size.</source>
+            </trans-unit>
+            <trans-unit id="dialog.convert" resname="dialog.convert">
+                <source>Convert</source>
+            </trans-unit>
+            <trans-unit id="dialog.cancel" resname="dialog.cancel">
+                <source>Cancel</source>
+            </trans-unit>
+            <trans-unit id="notify.started" resname="notify.started">
+                <source>Converting %s. You can keep working: you will be told when it is ready.</source>
+            </trans-unit>
+            <trans-unit id="notify.done" resname="notify.done">
+                <source>%1$s is ready: %2$s</source>
+            </trans-unit>
+            <trans-unit id="notify.failed" resname="notify.failed">
+                <source>%1$s could not be converted: %2$s</source>
+            </trans-unit>
+            <trans-unit id="notify.quoted" resname="notify.quoted">
+                <source>Converting %1$s costs %2$d credits, more than the limit per file. Approve it in Media &gt; Converter Studio.</source>
+            </trans-unit>
+            <trans-unit id="notify.open" resname="notify.open">
+                <source>Show in folder</source>
+            </trans-unit>
+            <trans-unit id="notify.reload" resname="notify.reload">
+                <source>Reload the list</source>
+            </trans-unit>
+            <trans-unit id="js.done" resname="js.done">
+                <source>%1$s is ready: %2$s</source>
+            </trans-unit>
+            <trans-unit id="js.failed" resname="js.failed">
+                <source>%1$s could not be converted: %2$s</source>
+            </trans-unit>
+            <trans-unit id="js.quoted" resname="js.quoted">
+                <source>Converting %1$s costs %2$d credits. Approve it in Media &gt; Converter Studio.</source>
+            </trans-unit>
+            <trans-unit id="js.reload" resname="js.reload">
+                <source>Reload the list</source>
+            </trans-unit>
+            <trans-unit id="js.approveConfirm" resname="js.approveConfirm">
+                <source>Go ahead with this conversion? It costs %d credits.</source>
+            </trans-unit>
+            <trans-unit id="js.removeConfirm" resname="js.removeConfirm">
+                <source>Remove this entry from the list? The files stay as they are.</source>
+            </trans-unit>
+            <trans-unit id="js.error" resname="js.error">
+                <source>Something went wrong. Try again in a few minutes.</source>
+            </trans-unit>
+            <trans-unit id="module.intro" resname="module.intro">
+                <source>Converts the files browsers cannot show (HEIC and RAW photos, MOV videos, Office documents) as they are uploaded, and any file in the file list to one of 67 formats (right-click a file, then Convert with Converter Studio…). Conversions run on converter.studio and use your account's credits.</source>
+            </trans-unit>
+            <trans-unit id="module.account" resname="module.account">
+                <source>Account</source>
+            </trans-unit>
+            <trans-unit id="module.plan" resname="module.plan">
+                <source>Plan</source>
+            </trans-unit>
+            <trans-unit id="module.credits" resname="module.credits">
+                <source>Credits left</source>
+            </trans-unit>
+            <trans-unit id="module.key" resname="module.key">
+                <source>API key</source>
+            </trans-unit>
+            <trans-unit id="module.keyFromEnvironment" resname="module.keyFromEnvironment">
+                <source>from the environment</source>
+            </trans-unit>
+            <trans-unit id="module.apiUrl" resname="module.apiUrl">
+                <source>API address</source>
+            </trans-unit>
+            <trans-unit id="module.buyCredits" resname="module.buyCredits">
+                <source>Plans and credits</source>
+            </trans-unit>
+            <trans-unit id="module.uploads" resname="module.uploads">
+                <source>Uploads</source>
+            </trans-unit>
+            <trans-unit id="module.rule.images" resname="module.rule.images">
+                <source>HEIC and RAW photos are stored as %s.</source>
+            </trans-unit>
+            <trans-unit id="module.rule.imagesOff" resname="module.rule.imagesOff">
+                <source>HEIC and RAW photos are stored as they are.</source>
+            </trans-unit>
+            <trans-unit id="module.rule.videos" resname="module.rule.videos">
+                <source>Videos become MP4 in place (pages and records using them show the MP4), and each original is kept next to its MP4.</source>
+            </trans-unit>
+            <trans-unit id="module.rule.videosOff" resname="module.rule.videosOff">
+                <source>Videos are stored as they are.</source>
+            </trans-unit>
+            <trans-unit id="module.rule.documents" resname="module.rule.documents">
+                <source>Office documents get a PDF copy next to them.</source>
+            </trans-unit>
+            <trans-unit id="module.rule.documentsOff" resname="module.rule.documentsOff">
+                <source>Office documents are stored as they are.</source>
+            </trans-unit>
+            <trans-unit id="module.rule.limit" resname="module.rule.limit">
+                <source>A conversion that costs more than %d credits waits for approval here.</source>
+            </trans-unit>
+            <trans-unit id="module.settingsHint" resname="module.settingsHint">
+                <source>Change these in the extension configuration (Settings &gt; Extension Configuration &gt; converter_studio).</source>
+            </trans-unit>
+            <trans-unit id="module.accountError" resname="module.accountError">
+                <source>converter.studio could not be reached with this API key</source>
+            </trans-unit>
+            <trans-unit id="module.setupTitle" resname="module.setupTitle">
+                <source>Connect your converter.studio account</source>
+            </trans-unit>
+            <trans-unit id="module.setup1" resname="module.setup1">
+                <source>Make an API key on your converter.studio account page (free accounts get 25 credits a day):</source>
+            </trans-unit>
+            <trans-unit id="module.setup2" resname="module.setup2">
+                <source>Then add it in Settings &gt; Extension Configuration &gt; converter_studio, or set the environment variable</source>
+            </trans-unit>
+            <trans-unit id="module.jobs" resname="module.jobs">
+                <source>Conversions</source>
+            </trans-unit>
+            <trans-unit id="module.working" resname="module.working">
+                <source>Working on conversions while this page is open…</source>
+            </trans-unit>
+            <trans-unit id="module.col.file" resname="module.col.file">
+                <source>File</source>
+            </trans-unit>
+            <trans-unit id="module.col.to" resname="module.col.to">
+                <source>To</source>
+            </trans-unit>
+            <trans-unit id="module.col.result" resname="module.col.result">
+                <source>Result</source>
+            </trans-unit>
+            <trans-unit id="module.col.status" resname="module.col.status">
+                <source>Status</source>
+            </trans-unit>
+            <trans-unit id="module.col.credits" resname="module.col.credits">
+                <source>Credits</source>
+            </trans-unit>
+            <trans-unit id="module.col.created" resname="module.col.created">
+                <source>Started</source>
+            </trans-unit>
+            <trans-unit id="module.approve" resname="module.approve">
+                <source>Approve</source>
+            </trans-unit>
+            <trans-unit id="module.retry" resname="module.retry">
+                <source>Retry</source>
+            </trans-unit>
+            <trans-unit id="module.remove" resname="module.remove">
+                <source>Remove</source>
+            </trans-unit>
+            <trans-unit id="module.noJobs" resname="module.noJobs">
+                <source>No conversions yet.</source>
+            </trans-unit>
+            <trans-unit id="module.background" resname="module.background">
+                <source>Without anyone in the backend</source>
+            </trans-unit>
+            <trans-unit id="module.backgroundText" resname="module.backgroundText">
+                <source>Videos and documents are converted in the background. While this module or the file list is open, they are worked on here; for the rest of the time, add a scheduler task "Execute console commands" running converterstudio:work every minute, or run it from cron. The second command converts files uploaded before the extension was installed.</source>
+            </trans-unit>
+            <trans-unit id="module.privacy" resname="module.privacy">
+                <source>Files are sent to converter.studio only to convert them, and are deleted there after 6 hours (https://converter.studio/privacy). If editors upload personal data, mention converter.studio in your site's privacy policy.</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

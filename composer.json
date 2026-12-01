@@ -1,0 +1,81 @@
+{
+  "name": "converter-studio/typo3-converter-studio",
+  "type": "typo3-cms-extension",
+  "description": "Converts HEIC and camera RAW photos to JPEG on upload, iPhone videos to MP4 and Office documents to PDF, and converts any file in the file list to one of 67 formats, through the Converter Studio API.",
+  "keywords": [
+    "TYPO3",
+    "extension",
+    "heic",
+    "raw",
+    "jpeg",
+    "mp4",
+    "pdf",
+    "file converter",
+    "fal"
+  ],
+  "homepage": "https://converter.studio",
+  "support": {
+    "email": "support@converter.studio",
+    "docs": "https://converter.studio/developers",
+    "issues": "https://converter.studio/support",
+    "source": "https://github.com/tariksucu/typo3-converter-studio"
+  },
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "Converter Studio",
+      "email": "support@converter.studio",
+      "homepage": "https://converter.studio",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "typo3/cms-backend": "^13.4 || ^14.3",
+    "typo3/cms-core": "^13.4 || ^14.3",
+    "typo3/cms-filelist": "^13.4 || ^14.3",
+    "typo3/cms-fluid": "^13.4 || ^14.3"
+  },
+  "require-dev": {
+    "typo3/coding-standards": "^0.8 || ^0.9",
+    "typo3/testing-framework": "^9.2"
+  },
+  "suggest": {
+    "typo3/cms-scheduler": "Runs queued conversions (videos, documents) without anyone in the backend: add an \"Execute console commands\" task for converterstudio:work."
+  },
+  "autoload": {
+    "psr-4": {
+      "ConverterStudio\\ConverterStudio\\": "Classes/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "ConverterStudio\\ConverterStudio\\Tests\\": "Tests/"
+    }
+  },
+  "config": {
+    "vendor-dir": ".Build/vendor",
+    "bin-dir": ".Build/bin",
+    "sort-packages": true,
+    "allow-plugins": {
+      "typo3/class-alias-loader": true,
+      "typo3/cms-composer-installers": true
+    }
+  },
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "converter_studio",
+      "version": "1.0.1",
+      "web-dir": ".Build/public",
+      "Package": {
+        "providesPackages": {}
+      }
+    }
+  },
+  "scripts": {
+    "ci:cgl": "php-cs-fixer fix --config=Build/php-cs-fixer.php --dry-run --diff",
+    "fix:cgl": "php-cs-fixer fix --config=Build/php-cs-fixer.php",
+    "test:unit": "phpunit -c Build/phpunit/UnitTests.xml",
+    "test:functional": "phpunit -c Build/phpunit/FunctionalTests.xml"
+  }
+}

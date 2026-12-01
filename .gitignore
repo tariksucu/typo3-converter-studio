@@ -1,0 +1,5 @@
+# Composer and test output (composer install inside this folder)
+/.Build/
+/var/
+/composer.lock
+/.php-cs-fixer.cache

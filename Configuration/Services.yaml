@@ -1,0 +1,30 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  ConverterStudio\ConverterStudio\:
+    resource: '../Classes/*'
+
+  # Used by the upload listener and the backend, and replaced in tests.
+  ConverterStudio\ConverterStudio\Configuration\ExtensionSettings:
+    public: true
+
+  ConverterStudio\ConverterStudio\Job\JobRunner:
+    public: true
+
+  ConverterStudio\ConverterStudio\Job\JobRepository:
+    public: true
+
+  ConverterStudio\ConverterStudio\EventListener\ConvertUploads:
+    public: true
+
+  ConverterStudio\ConverterStudio\EventListener\UploadDetector:
+    public: true
+
+  ConverterStudio\ConverterStudio\Command\ConvertCommand:
+    public: true
+
+  ConverterStudio\ConverterStudio\Command\WorkCommand:
+    public: true

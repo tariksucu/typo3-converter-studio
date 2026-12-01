@@ -1,0 +1,6 @@
+# Left out of the Packagist and TER packages: only for developing the extension.
+/.editorconfig export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/Build export-ignore
+/Tests export-ignore
